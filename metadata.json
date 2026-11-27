@@ -1,0 +1,11 @@
+{
+  "name": "EscudoBR — Busca Segura por Voz & Anti-Golpe em 4 Camadas",
+  "description": "Buscador seguro por voz (Gemini 3.8 Live) e texto com verificação anti-golpe em cascata de 4 camadas (Allowlist eTLD+1, RDAP + Google Safe Browsing API, Auditoria HTML + Decoder Pix EMV + CNPJ BrasilAPI e Veredito Estruturado Gemini 3.8 Flash).",
+  "requestFramePermissions": [
+    "microphone",
+    "clipboard-read"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
